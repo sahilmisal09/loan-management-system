@@ -154,7 +154,3 @@ The API starts on **http://localhost:8080**.
 - **Secrets are environment-driven** — the committed `application.properties` contains only placeholders.
 
 ---
-
-## 👤 Author
-
-Built by **noorkang3242-tech** — a portfolio project demonstrating Spring Boot, Spring Security/JWT, and clean REST API design.
